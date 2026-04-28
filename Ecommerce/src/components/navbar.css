@@ -1,0 +1,28 @@
+.navbar{
+    background-color: rgb(181, 34, 34);
+    height: 20vh;
+    width: 99vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    
+
+}
+.logo{
+    color: azure;
+    text-align: start;
+    padding-top: 20px;
+    padding: 20;
+    font-size: 50px;
+    
+
+}
+.nav-links{
+    color: azure;
+    display: flex;
+    text-align: end;
+    justify-content: space-between;
+    gap: 25px;
+    list-style: none;
+    font-size: medium;
+}

@@ -1,0 +1,10 @@
+.footer-box{
+    height: 35vh;
+    width: 100vw;
+    background-color:rgb(205, 194, 194) ;
+    margin-top: -20px;
+}
+.sub-line{
+    display: flex;
+    justify-content: space-between;
+}

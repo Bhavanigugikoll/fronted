@@ -1,0 +1,24 @@
+.main-heading {
+  color: blue;
+  background-color: yellow;
+  text-align: center;
+  font-size: 30px;
+}
+.main-container {
+  background-color: rgb(214, 116, 116);
+  text-align: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.button-style {
+  background-color: rgb(78, 105, 160);
+  font-size: 20px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding: 40px;
+  border-color: rgb(255, 255, 2550);
+  border-width: 30px;
+  border-style: solid;
+}

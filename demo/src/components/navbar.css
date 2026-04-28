@@ -1,0 +1,32 @@
+.navbar-parent{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 94, 0);
+    padding-left: 30px;
+    padding-right: 30px;
+    color: white;
+
+}
+.nav-options{
+    display: flex;
+    gap: 20px;
+
+}
+.login{
+    background-color: rgb(39, 145, 215);
+    margin-right: 20px;
+    font-size:20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    color: azure;
+}
+.sigin{
+     background-color: rgb(39, 145, 215);
+    margin-right: 20px;
+    font-size:20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    color: azure;
+}

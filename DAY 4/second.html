@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      * {
+        text-align: center;
+      }
+      .bulb-image {
+        height: 30vh;
+        width: 30vw;
+      }
+    </style>
+  </head>
+  <body>
+    <img
+      src="https://cdn.vectorstock.com/i/1000v/05/10/realistic-light-bulb-icon-turning-on-vector-28050510.jpg"
+      alt="bulb"
+      class="bulb-image"
+      id="bulbon"
+    />
+
+    <button onclick="lighton()">lighton</button>
+    <button onclick="lightoff()">lightoff</button>
+    <script>
+      let a = document.getElementById("bulbon");
+      function lighton() {
+        a.src =
+          "https://cdn.vectorstock.com/i/1000v/05/10/realistic-light-bulb-icon-turning-on-vector-28050510.jpg";
+      }
+      function lightoff() {
+        a.src =
+          "https://cdn.vectorstock.com/i/1000v/70/44/3d-realistic-off-light-bulb-icon-closeup-vector-27407044.jpg";
+      }
+    </script>
+  </body>
+</html>

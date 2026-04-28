@@ -1,0 +1,13 @@
+.main-heading {
+  color: white;
+  background-color: rgb(235, 107, 33);
+  text-align: center;
+}
+.sub-heading {
+  text-align: center;
+}
+.head-container {
+  background-color: bisque;
+  height: 50px;
+  width: 50px;
+}

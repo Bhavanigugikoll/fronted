@@ -1,0 +1,22 @@
+.Abc{
+  height: 200px;
+  width: 200px;
+}
+.card{
+  width: 300px;
+  height: 320px;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 5px;
+}
+.buttonstyle{
+  background-color: rgb(23, 12, 235);
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+
